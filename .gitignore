@@ -1,0 +1,26 @@
+.idea
+/dist
+/target
+CHANGELOG.md
+dummy.go
+odd-ctl/applications.yaml
+odd-ctl/applications.json
+/.vs
+/bar-schema
+/odd-engine-schema
+/.wrangler
+/.xwin-cache
+result
+/.direnv
+
+# Pristine upstream komorebi 0.1.40 source kept locally for diffing —
+# excluded from the public repo to keep clone size manageable.
+/backup
+# Windows MSI build output.
+/wix
+# Editor / agent / OS noise.
+/.claude
+desktop.ini
+# Atomic-write fallout from config writers (workspaces panel, etc.).
+*.bak
+*.tmp
